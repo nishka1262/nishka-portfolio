@@ -33,8 +33,8 @@ export const education = {
   degree: "B.Tech in Electronics and Communication Engineering",
   school: "Techno Main Salt Lake",
   status: "Currently in third year",
-  graduation: "Graduation year: to be added",
-  cgpa: "CGPA: to be added",
+  graduation: "Graduation year: 2028",
+  cgpa: "Latest SGPA: 7.36",
 };
 
 export const achievements = [
